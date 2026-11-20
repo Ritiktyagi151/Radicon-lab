@@ -243,12 +243,12 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
             <div className="text-[16px] text-gray-700 text-center sm:text-right order-1 sm:order-2">
               Design & Development by{' '}
               <Link
-                href="https://jaikvik.com"
+                href="https://www.jaiviktechnology.com/"
                 target="_blank"
                 rel="noreferrer"
                 className="text-slate-700 hover:text-blue-500 transition-colors font-semibold"
               >
-                Jaikvik Technology India Pvt Ltd
+                Jaivik Technology India Pvt Ltd
               </Link>
             </div>
           </div>
