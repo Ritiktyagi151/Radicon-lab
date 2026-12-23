@@ -20,6 +20,7 @@ import {
 // ── Data (No changes made here) ──
 const quickLinks = [
   { href: '/about', label: 'About Us' },
+  { href: '/adverse-event-reporting', label: 'AE Reporting' },
   { href: '/contact', label: 'Contact Us' },
   { href: '/pdf/company_profile.pdf', label: 'Company Profile' },
   { href: '/career', label: 'Career' },
@@ -87,10 +88,10 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
 
       <div className="relative z-10">
         {/* ── Main Grid ── */}
-        <div className="relative mx-auto grid max-w-8xl grid-cols-1 gap-x-8 gap-y-10 px-5 pb-10 pt-16 sm:grid-cols-2 sm:pb-12 sm:pt-24 md:grid-cols-2 lg:grid-cols-[1.3fr_.6fr_.6fr_1.3fr_1.2fr] lg:pt-28 xl:px-12">
+        <div className="relative mx-auto grid max-w-8xl grid-cols-2 gap-x-4 gap-y-10 px-5 pb-10 pt-16 sm:gap-x-8 sm:pb-12 sm:pt-24 lg:gap-x-4 lg:grid-cols-[1.2fr_.65fr_.8fr_1.2fr_1.15fr] xl:gap-x-8 xl:grid-cols-[1.3fr_.6fr_.6fr_1.3fr_1.2fr] lg:pt-28 xl:px-12">
           
           {/* Brand Column */}
-          <div className="group/col col-span-1 sm:col-span-2 md:col-span-2 lg:col-span-1">
+          <div className="group/col col-span-2 lg:col-span-1">
             <Link href={hrefFor('/')} className="inline-flex items-center gap-2.5 mb-6" aria-label="Radicon Home">
               <Image className="h-16 w-auto" src="/radicon-logo.png" alt="Radicon logo" width={160} height={64} />
             </Link>
@@ -115,7 +116,7 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
 
           {/* Quick Links Column */}
           <div className="group">
-            <h2 className="relative pb-3 text-[15px] font-bold uppercase tracking-widest text-gray-900 mb-6 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-6 after:h-[2px] after:bg-[#e34d55] after:transition-all after:duration-300 group-hover:after:w-12">
+            <h2 className="relative pb-3 text-[13px] sm:text-[15px] font-bold uppercase tracking-wide sm:tracking-widest text-gray-900 mb-6 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-6 after:h-[2px] after:bg-[#e34d55] after:transition-all after:duration-300 group-hover:after:w-12">
               Quick Links
             </h2>
             <ul className="space-y-[11px]">
@@ -125,9 +126,9 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
                     href={link.href.endsWith('.pdf') ? link.href : hrefFor(link.href)}
                     target={link.href.endsWith('.pdf') ? '_blank' : undefined}
                     rel={link.href.endsWith('.pdf') ? 'noreferrer' : undefined}
-                    className="group/link inline-flex items-center text-[16px] text-gray-600  transition-all duration-300 hover:text-slate-700 hover:pl-4"
+                    className="group/link inline-flex items-center text-sm sm:text-[16px] text-gray-600  transition-all duration-300 hover:text-slate-700 sm:hover:pl-4"
                   >
-                    <span className="opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
+                    <span className="hidden sm:inline opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
                     {link.label}
                   </Link>
                 </li>
@@ -137,31 +138,31 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
 
           {/* Our Products Column */}
           <div className="group">
-            <h2 className="relative pb-3 text-[15px] font-bold uppercase tracking-widest text-gray-900 mb-6 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-6 after:h-[2px] after:bg-[#e34d55] after:transition-all after:duration-300 group-hover:after:w-12">
+            <h2 className="relative pb-3 text-[13px] sm:text-[15px] font-bold uppercase tracking-wide sm:tracking-widest text-gray-900 mb-6 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-6 after:h-[2px] after:bg-[#e34d55] after:transition-all after:duration-300 group-hover:after:w-12">
               Our Products
             </h2>
             <ul className="space-y-[11px]">
               <li>
-                <Link href="/product-tablets" className="group/link inline-flex items-center text-[16px] text-gray-700  transition-all duration-300 hover:text-slate-700 hover:pl-4">
-                  <span className="opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
+                <Link href="/product-tablets" className="group/link inline-flex items-center text-sm sm:text-[16px] text-gray-700  transition-all duration-300 hover:text-slate-700 sm:hover:pl-4">
+                  <span className="hidden sm:inline opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
                   Tablets
                 </Link>
               </li>
               <li>
-                <Link href="/product-capsules" className="group/link inline-flex items-center text-[16px] text-gray-700 transition-all duration-300 hover:text-slate-700 hover:pl-4">
-                  <span className="opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
+                <Link href="/product-capsules" className="group/link inline-flex items-center text-sm sm:text-[16px] text-gray-700 transition-all duration-300 hover:text-slate-700 sm:hover:pl-4">
+                  <span className="hidden sm:inline opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
                   Capsules
                 </Link>
               </li>
               <li>
-                <Link href="/product-ointments" className="group/link inline-flex items-center text-[16px] text-gray-700  transition-all duration-300 hover:text-slate-700 hover:pl-4">
-                  <span className="opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
+                <Link href="/product-ointments" className="group/link inline-flex items-center text-sm sm:text-[16px] text-gray-700  transition-all duration-300 hover:text-slate-700 sm:hover:pl-4">
+                  <span className="hidden sm:inline opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
                   Ointments
                 </Link>
               </li>
               <li>
-                <Link href="/product-orally-disintegrating-strips" className="group/link inline-flex items-center text-[16px] text-gray-700  transition-all duration-300 hover:text-slate-700 hover:pl-4">
-                  <span className="opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
+                <Link href="/product-orally-disintegrating-strips" className="group/link inline-flex items-center text-sm sm:text-[16px] text-gray-700  transition-all duration-300 hover:text-slate-700 sm:hover:pl-4">
+                  <span className="hidden sm:inline opacity-0 -translate-x-2 text-[10px] text-slate-400 transition-all duration-200 group-hover/link:opacity-100 group-hover/link:translate-x-[-8px]">→</span>
                   Orally-Disintegrating Strips
                 </Link>
               </li>
@@ -169,7 +170,7 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
           </div>
 
           {/* Our Services Column */}
-          <div className="group">
+          <div className="group col-span-2 sm:col-span-1">
             <h2 className="relative pb-3 text-[15px] font-bold uppercase tracking-widest text-gray-900 mb-6 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-6 after:h-[2px] after:bg-[#e34d55] after:transition-all after:duration-300 group-hover:after:w-12">
               Our Services
             </h2>
@@ -189,7 +190,7 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
           </div>
 
           {/* Get In Touch Column */}
-          <div className="group">
+          <div className="group col-span-2 sm:col-span-1">
             <h2 className="relative pb-3 text-[15px] font-bold uppercase tracking-widest text-gray-900 mb-6 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-6 after:h-[2px] after:bg-[#e34d55] after:transition-all after:duration-300 group-hover:after:w-12">
               Get In Touch
             </h2>
@@ -203,7 +204,7 @@ export default function Footer({ initialRoutes }: { initialRoutes?: PublicSeoRou
                     <Icon className="text-slate-700 transition-colors duration-300 text-[15px]" />
                   </div>
                   {item.href ? (
-                    <a href={item.href} target={item.href.startsWith('http') ? '_blank' : undefined} rel={item.href.startsWith('http') ? 'noreferrer' : undefined} className="text-[20px] leading-[1.4] text-gray-600 transition-colors duration-200 hover:text-slate-900">
+                    <a href={item.href} target={item.href.startsWith('http') ? '_blank' : undefined} rel={item.href.startsWith('http') ? 'noreferrer' : undefined} className="break-words min-w-0 text-[16px] xl:text-[20px] leading-[1.4] text-gray-600 transition-colors duration-200 hover:text-slate-900">
                       {item.label}
                     </a>
                   ) : (

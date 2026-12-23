@@ -465,7 +465,7 @@ const Navbar = ({ initialRoutes }: { initialRoutes?: PublicSeoRoute[] }) => {
             </Link>
 
             {/* Desktop Navigation Links */}
-            <ul className="hidden lg:flex items-center gap-5 text-[15px] text-gray-900 font-medium xl:gap-10 xl:text-[16px]">
+            <ul className="hidden lg:flex items-center gap-3 text-[14px] text-gray-900 font-medium xl:gap-7 2xl:gap-10 xl:text-[16px]">
               <li className="group relative">
                 <Link href={hrefFor('/')} className="flex items-center gap-1 text-slate-900 transition-colors hover:text-slate-600">
                   Home  
@@ -512,6 +512,7 @@ const Navbar = ({ initialRoutes }: { initialRoutes?: PublicSeoRoute[] }) => {
                 </div>
               </li>
               <li><Link href={hrefFor('/blog')} className="hover:text-slate-600 transition-colors">Blog</Link></li>
+              <li><Link href={hrefFor('/adverse-event-reporting')} className="whitespace-nowrap hover:text-slate-600 transition-colors">AE Reporting</Link></li>
               <li><Link href={hrefFor('/contact')} className="hover:text-slate-600 transition-colors">Contact</Link></li>
             </ul>
 
@@ -580,6 +581,7 @@ const Navbar = ({ initialRoutes }: { initialRoutes?: PublicSeoRoute[] }) => {
             </Link>
           ))}
           <Link href={hrefFor('/blog')} onClick={closeMobileMenu} className="block text-lg font-medium border-b pb-2">Blog</Link>
+          <Link href={hrefFor('/adverse-event-reporting')} onClick={closeMobileMenu} className="block text-lg font-medium border-b pb-2">AE Reporting</Link>
           <div className="border-b pb-4">
             <button
               type="button"
